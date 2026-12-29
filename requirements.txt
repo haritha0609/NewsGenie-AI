@@ -1,0 +1,10 @@
+Django>=5.2,<5.3
+djangorestframework
+django-debug-toolbar
+feedparser
+beautifulsoup4
+pytz
+gTTS
+newspaper3k
+sumy
+lxml
